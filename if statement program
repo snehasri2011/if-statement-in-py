@@ -1,0 +1,5 @@
+#simple if statement
+age=int(input("enter  age")
+if age>=19:
+  print("senior of the college")
+print("This code is executed")
